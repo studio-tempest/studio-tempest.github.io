@@ -3,18 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#151310">
-  <title>템페스트 스튜디오 | Tempest Studio</title>
-  <meta name="description" content="템페스트 스튜디오는 모바일 게임을 만드는 독립 개발 스튜디오입니다. 개발 중인 모바일 전략 게임 ProjectWW를 만나보세요.">
-  <meta property="og:title" content="템페스트 스튜디오 | Tempest Studio">
-  <meta property="og:description" content="작고 단단한 모바일 게임을 만듭니다.">
-  <meta property="og:image" content="https://tempeststudio.co.kr/assets/projectww-key-art.webp">
+  <meta name="theme-color" content="#fff9e9">
+  <title>토스트 타이쿤 | 템페스트 스튜디오</title>
+  <meta name="description" content="템페스트 스튜디오의 캐주얼 요리 게임 토스트 타이쿤. 동물 친구들과 6개 지역, 60개 스테이지를 여행하세요. 설치 없이 웹에서 무료로 플레이할 수 있어요.">
+  <meta property="og:title" content="토스트 타이쿤 | Tempest Studio">
+  <meta property="og:description" content="노릇하게 굽고 한 장 더 서비스! 지금 브라우저에서 무료로 즐겨 보세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tempeststudio.co.kr/">
+  <meta property="og:image" content="https://tempeststudio.co.kr/assets/toast-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="동물 친구들과 노릇한 토스트가 그려진 토스트 타이쿤">
   <link rel="icon" href="assets/tempest-icon.png" type="image/png">
+  <link rel="preload" href="assets/Jua.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="studio.css">
   <script>
     if (new URLSearchParams(location.search).get('lang') === 'en') {
       document.documentElement.lang = 'en';
-      document.title = 'Tempest Studio | Independent Mobile Game Studio';
+      document.title = 'ToastTycoon | Tempest Studio';
     }
   </script>
 </head>
@@ -39,65 +45,90 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-art" src="assets/projectww-key-art.webp" alt="" width="884" height="1570" fetchpriority="high">
       <div class="container hero-inner">
+        <img class="hero-art" src="assets/toast-hero.svg" alt="토스트 타이쿤" data-alt-en="ToastTycoon" width="544" height="528" fetchpriority="high">
         <div class="hero-content">
           <p class="eyebrow">
-            <span data-language="ko">독립 모바일 게임 스튜디오</span>
-            <span data-language="en">Independent mobile game studio</span>
+            <span data-language="ko">토스트 타이쿤</span><span data-language="en">ToastTycoon</span>
           </p>
           <h1 id="hero-title">
-            <span data-language="ko">작고 단단한<br><em>모바일 게임.</em></span>
-            <span data-language="en">Small games.<br><em>Built to last.</em></span>
+            <span data-language="ko">노릇하게 굽고<br><em>한 장 더 서비스!</em></span>
+            <span data-language="en">Golden toast.<br><em>One extra slice!</em></span>
           </h1>
           <p class="hero-description">
-            <span data-language="ko">템페스트 스튜디오는 누구나 쉽게 시작하고 오래 즐길 수 있는 모바일 게임을 만듭니다.</span>
-            <span data-language="en">Tempest Studio makes mobile games that are easy to pick up and fun to keep playing.</span>
+            <span data-language="ko">동물 손님들이 가게 앞에 줄을 섰어요. 빵을 뒤집어 주문을 채우고, 웃는 손님에게 한 장 더 드리면 콤보가 터져요!</span>
+            <span data-language="en">Hungry critters are lining up at your toast stand. Flip each slice, fill their orders and give a smiling customer an extra slice to start a combo!</span>
           </p>
-          <a class="button" href="#games">
-            <span data-language="ko">개발 중인 게임 보기</span><span data-language="en">See what we’re making</span>
-          </a>
+          <div class="actions">
+            <a class="button" href="toast-tycoon/">
+              <span data-language="ko">무료로 플레이</span><span data-language="en">Play for free</span>
+            </a>
+            <a class="more" href="#games">
+              <span data-language="ko">게임 소개</span><span data-language="en">Game info</span>
+            </a>
+          </div>
+          <p class="play-note">
+            <span data-language="ko">설치 없이 즐기는 한국어 웹 체험판이에요.<br>진행 상황은 이 브라우저에 저장돼요.</span>
+            <span data-language="en">Korean demo. No download needed.<br>Progress is saved in this browser.</span>
+          </p>
         </div>
       </div>
     </section>
 
     <section class="project-section container" id="games" aria-labelledby="project-title">
-      <div class="project-grid">
-        <div class="project-copy">
-          <p class="eyebrow">
-            <span data-language="ko">모바일 전략 · 개발 중</span><span data-language="en">Mobile strategy · In development</span>
-          </p>
-          <h2 id="project-title">ProjectWW</h2>
-          <p class="project-description">
-            <span data-language="ko">식량을 모아 유닛을 전장에 내보내고, 우리 기지를 지키면서 적의 기지를 공략하는 모바일 전략 게임입니다.</span>
-            <span data-language="en">Gather food, deploy your units and take down the enemy base while defending your own in this mobile strategy game.</span>
-          </p>
-          <p class="project-platform">
-            <span data-language="ko">ProjectWW는 개발명입니다. Android 출시를 준비하고 있습니다.</span>
-            <span data-language="en">ProjectWW is the working title. We’re preparing an Android release.</span>
-          </p>
-        </div>
-        <figure class="project-figure">
-          <div class="project-art">
-            <img class="battlefield" src="assets/projectww-battlefield.webp" loading="lazy" width="960" height="660"
-                 alt="숲과 바위 사이로 흙길이 이어지는 전장" data-alt-en="A dirt road winding between trees and rocks">
-            <img class="clubman" src="assets/projectww-clubman.webp" loading="lazy" width="558" height="560"
-                 alt="돌무기를 들고 파란 천을 두른 석기 시대 유닛" data-alt-en="A Stone Age unit in blue carrying a stone weapon">
-          </div>
-          <figcaption>
-            <span data-language="ko">ProjectWW 개발 아트</span><span data-language="en">ProjectWW development artwork</span>
-          </figcaption>
-        </figure>
+      <div class="project-art">
+        <img src="assets/toast-play.png" loading="lazy" width="864" height="1728"
+             alt="동물 손님들의 주문에 맞춰 토스트를 굽는 게임 화면" data-alt-en="Grilling toast to fill the animals’ orders">
+        <img src="assets/toast-map.png" loading="lazy" width="864" height="1728"
+             alt="토스트 타이쿤의 월드맵과 스테이지 선택 화면" data-alt-en="The ToastTycoon world map and stage selection">
+      </div>
+      <div class="project-copy">
+        <p class="eyebrow">
+          <span data-language="ko">캐주얼 요리 게임</span><span data-language="en">Casual cooking game</span>
+        </p>
+        <h2 id="project-title">
+          <span data-language="ko">버터 마을부터<br>별빛 도시까지</span>
+          <span data-language="en">From Butter Village<br>to Starlight City</span>
+        </h2>
+        <ul class="features">
+          <li>
+            <img src="assets/map.svg" width="40" height="40" alt="">
+            <div>
+              <h3><span data-language="ko">6개 지역, 60개 스테이지</span><span data-language="en">6 maps, 60 stages</span></h3>
+              <p><span data-language="ko">스테이지마다 달라지는 미션을 완수하고 별 세 개를 모아 보세요.</span><span data-language="en">Each stop has its own missions. Can you earn all three stars at every stage?</span></p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/chef.svg" width="40" height="40" alt="">
+            <div>
+              <h3><span data-language="ko">나만의 토스트 가게</span><span data-language="en">Your own toast stand</span></h3>
+              <p><span data-language="ko">불판을 업그레이드하고 새 레시피를 익혀요. 동물 조수도 함께 일해요.</span><span data-language="en">Upgrade your grill, learn new recipes and bring an animal assistant along to help.</span></p>
+            </div>
+          </li>
+          <li>
+            <img src="assets/gift.svg" width="40" height="40" alt="">
+            <div>
+              <h3><span data-language="ko">세 가지 보너스</span><span data-language="en">Three bonus options</span></h3>
+              <p><span data-language="ko">15초를 더 받고 시작하거나 영업을 20초 연장할 수 있어요. 마감할 땐 수입 두 배 보너스도 있어요!</span><span data-language="en">Start with 15 extra seconds, extend a shift by 20 seconds or double your earnings at closing time.</span></p>
+            </div>
+          </li>
+        </ul>
+        <a class="button" href="toast-tycoon/">
+          <span data-language="ko">토스트 타이쿤 시작하기</span><span data-language="en">Play ToastTycoon</span>
+        </a>
       </div>
     </section>
 
-    <section class="contact-section container" id="contact" aria-labelledby="contact-title">
-      <div class="contact-panel">
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-panel">
         <div>
-          <h2 id="contact-title"><span data-language="ko">문의하기</span><span data-language="en">Get in touch</span></h2>
-          <p><span data-language="ko">게임 이용 및 스튜디오 관련 문의를 받습니다.</span><span data-language="en">For game support and studio inquiries.</span></p>
+          <h2 id="contact-title"><span data-language="ko">템페스트 스튜디오</span><span data-language="en">Tempest Studio</span></h2>
+          <p><span data-language="ko">누구나 쉽게 시작하고 오래 즐길 수 있는 모바일 게임을 만듭니다.</span><span data-language="en">We’re an independent studio making mobile games that are easy to pick up and fun to keep playing.</span></p>
         </div>
-        <a class="contact-email" href="mailto:support@tempeststudio.co.kr">support@tempeststudio.co.kr</a>
+        <div>
+          <p><span data-language="ko">게임 지원 및 스튜디오 문의</span><span data-language="en">Game support and studio inquiries</span></p>
+          <a class="contact-email" href="mailto:support@tempeststudio.co.kr">support@tempeststudio.co.kr</a>
+        </div>
       </div>
     </section>
   </main>
