@@ -5,7 +5,8 @@
 ## 홈페이지
 
 - `index.html`과 `studio.css`에서 한국어 및 [영어 소개](https://tempeststudio.co.kr/?lang=en)를 관리합니다. 두 언어 모두 `toast-tycoon/`에서 같은 한국어 체험판을 실행합니다. 진행 상황은 플레이한 브라우저에 저장됩니다.
-- `assets/toast-hero.svg`는 대표 일러스트이며 `assets/toast-og.jpg`는 공유용 이미지입니다. `assets/toast-play.png`와 `assets/toast-map.png`는 각각 영업 화면과 월드맵 스크린샷입니다.
+- v4에서는 거리의 가게를 6호점까지 키울 수 있습니다. 돌아오면 오프라인 수익을 받거나 두 배 보상을 선택할 수 있습니다. 별도 도전 모드인 토스트 컵에서는 손님을 한 명씩 맞아 주문을 받고 재료 8가지로 메뉴 48종을 만듭니다. 총 60개 스테이지가 있습니다.
+- `assets/toast-hero.svg`는 대표 일러스트이며 `assets/toast-og.jpg`는 공유용 이미지입니다. `assets/toast-street.png`와 `assets/toast-play.png`는 각각 거리 가게와 토스트 컵의 화면입니다. 스크린샷은 864 × 1728 픽셀로 준비합니다.
 - 제목에는 [주아체](assets/Jua-OFL.txt)를 사용합니다. 제목이나 버튼 문구를 변경하면 ToastTycoon 저장소의 `Client/assets/resources/Jua.ttf`를 원본으로 사용해 홈페이지 루트에서 `pyftsubset /원본/경로/Jua.ttf --text-file=index.html --flavor=woff --output-file=assets/Jua.woff`를 실행합니다.
 
 ## 게임 업데이트
